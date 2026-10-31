@@ -5,7 +5,6 @@
 soong_namespace {
     imports: [
         "device/xiaomi/raphael",
-        "hardware/qcom-caf/common/libqti-perfd-client",
         "hardware/qcom-caf/sm8150",
         "hardware/qcom-caf/sm8350",
         "hardware/xiaomi",
@@ -2288,42 +2287,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "fingerprint.goodix_fod.default",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/fingerprint.goodix_fod.default.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libbase",
-                "libhidlbase",
-                "libvndksupport",
-                "libhwbinder",
-                "libhidltransport",
-                "libbinder",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libgf_hal",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.sensorscalibrate@1.0-impl",
     owner: "xiaomi",
     strip: {
@@ -3096,31 +3059,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libarm_proxy_skel",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libarm_proxy_skel.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libdl",
-                "libhvx_proxy_stub",
-                "libm",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libc++_shared",
     owner: "xiaomi",
     strip: {
@@ -3436,67 +3374,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libgf_hal",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libgf_hal.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libhwbinder",
-                "libhidltransport",
-                "libbinder",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libhardware",
-                "libion",
-                "libQSEEComAPI",
-                "vendor.goodix.hardware.biometrics.fingerprint@2.1",
-                "libc",
-                "libm",
-                "libdl",
-                "libc++",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libhvx_proxy_stub",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libhvx_proxy_stub.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libdl",
-                "libcdsprpc",
-                "libm",
-                "libc",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
