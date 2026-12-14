@@ -164,7 +164,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.audiohalext@1.0-impl \
-    libadm \
     libaudio_log_utils \
     libaudioconfigstore \
     libaudioparsers \
