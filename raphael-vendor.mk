@@ -163,16 +163,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/raphael/proprietary/vendor/libnfc-nxp_RF.conf:$(TARGET_COPY_OUT_VENDOR)/libnfc-nxp_RF.conf
 
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.audiohalext@1.0-impl \
-    libaudio_log_utils \
-    libaudioconfigstore \
-    libaudioparsers \
-    libaudioroute_ext \
-    libdrc \
-    libhdmipassthru \
-    libsurround_3mic_proc \
-    vendor.qti.hardware.audiohalext@1.0 \
-    libxlog \
     com.qti.sensor.imx586_raphael \
     com.qti.sensor.ov8856_raphael \
     com.qti.sensor.s5k3l6_raphael \
