@@ -265,6 +265,7 @@ PRODUCT_PACKAGES += \
     libmivendor_module_motor \
     libmpbase \
     libremosaic_daemon \
+    libremosaiclib \
     libsensorcal \
     libsensorslog \
     libsn100u_fw \
@@ -310,5 +311,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.sensorscalibrate@1.0-service \
     vendor.xiaomi.hardware.motor@1.0-service \
     init.qcom.sensors \
+    remosaic_daemon \
     sensors.qti \
     sscrpcd
