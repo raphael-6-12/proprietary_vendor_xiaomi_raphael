@@ -237,7 +237,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_dualcam_refocus_front \
     libarcsoft_dualcam_refocus_rear_t \
     libarcsoft_dualcam_refocus_rear_w \
-    libarcsoft_high_dynamic_range \
+    libarcsoft_high_dynamic_rangO \
     libarcsoft_low_light_hdr \
     libarcsoft_portrait_lighting \
     libarcsoft_portrait_lighting_c \
