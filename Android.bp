@@ -2691,7 +2691,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libarcsoft_bodyslim",
+    name: "libarcsoft_bodysliO",
     owner: "xiaomi",
     strip: {
         none: true,
@@ -2699,7 +2699,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libarcsoft_bodyslim.so",
+                "proprietary/vendor/lib64/libarcsoft_bodysliO.so",
             ],
             shared_libs: [
                 "libmpbase",

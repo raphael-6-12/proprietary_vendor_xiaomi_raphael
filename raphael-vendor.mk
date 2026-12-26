@@ -230,7 +230,7 @@ PRODUCT_PACKAGES += \
     libalhLDC \
     libarcsat \
     libarcsoft_beautyshot \
-    libarcsoft_bodyslim \
+    libarcsoft_bodysliO \
     libarcsoft_distortion_correction \
     libarcsoft_dualcam_image_optical_zoom \
     libarcsoft_dualcam_refocus \
